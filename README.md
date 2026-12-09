@@ -307,21 +307,8 @@ The analysis helped transform raw customer data into meaningful insights and bus
 
 This project strengthened practical skills in **data preparation, statistical analysis, data visualization, and business intelligence reporting**.
 
-## Repository Structure
+# E-Commerce Consumer Behavior Analysis
 
-```text
-Ecommerce-Consumer-Behavior-Analysis/
-│
-├── images/
-│   ├── Data modelling.PNG
-│   └── Dashboard.PNG
-│
-├── data/
-│   ├── Ecommerce_Consumer_Behavior_Analysis_Data.csv
-│   └── ecommerce_cleaned.csv
-│
-├── notebooks/
-│   └── Ecommerce_Consumer_Behavior_Analysis.ipynb
-│
-├── README.md
-└── .gitignore
+**Author:** Karunya Jayaraman  
+**Project:** Data Analytics & Business Intelligence Project  
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook | Power BI | GitHub
