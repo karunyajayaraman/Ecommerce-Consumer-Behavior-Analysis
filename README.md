@@ -231,10 +231,6 @@ The dashboard presents key analytical findings through visualizations covering:
 
 The interactive dashboard enables users to filter customer segments, compare purchasing patterns, and derive meaningful business insights.
 
-## Dashboard Preview
-
-![E-Commerce Consumer Behavior Dashboard](images/ecommerce_dashboard.png)
-
 ### 8.1 Data Model
 
 The following screenshot shows the data model used for the Power BI analysis.
