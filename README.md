@@ -233,12 +233,12 @@ The interactive dashboard enables users to filter customer segments, compare pur
 
 ### 8.1 Data Model
 
-The following screenshot shows the data model used for the Power BI analysis.
+The following image illustrates the data model used for the Power BI analysis.
 
-![Power BI Data Model](images/data_model.png)
+![Power BI Data Model](images/Data%20modelling.PNG)
 
 ### 8.2 Power BI Dashboard
 
-The following screenshot presents the interactive E-Commerce Consumer Behavior Analysis dashboard.
+The following image presents the interactive E-Commerce Consumer Behavior Analysis dashboard.
 
-![E-Commerce Consumer Behavior Dashboard](images/ecommerce_dashboard.png)
+![E-Commerce Consumer Behavior Dashboard](images/Dashboard.PNG)
