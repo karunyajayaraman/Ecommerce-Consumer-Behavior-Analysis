@@ -181,7 +181,7 @@ The analysis covered the following areas:
 
 ## Data Modeling & Power BI Dashboard
 
-### 8.1 Data Modeling & Preparation
+### Data Preparation for Power BI
 
 The cleaned dataset was imported into **Microsoft Power BI** for further data preparation, modeling, and visualization.
 
