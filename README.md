@@ -95,3 +95,50 @@ The following tools and technologies were used for data preparation, exploratory
 - **Data Visualization**
 - **Business Intelligence & Dashboard Development**
 - **Data-Driven Business Recommendations**
+
+## Data Cleaning & Preparation
+
+Data cleaning and preprocessing were performed using **Python and Pandas** to improve data quality and prepare the dataset for exploratory data analysis and Power BI reporting.
+
+### Data Cleaning Steps
+
+1. **Data Inspection**
+   - Examined dataset structure, dimensions, and column data types.
+   - Identified missing values and duplicate records.
+   - Reviewed data distributions and unique categorical values.
+
+2. **Missing Value Treatment**
+   - Replaced all Identified **247 missing values** in `Social_Media_Influence` with **"Unknown"** instead of mode imputation to avoid introducing bias.
+   - Replaced all **256 missing values** in `Engagement_with_Ads` with **"Unknown"** to preserve customer records without making assumptions about advertising engagement.
+
+   **Result:** All identified missing values were handled without removing customer records.
+
+3. **Column Renaming**
+   - Renamed `Time_Spent_on_Product_Research(hours)` to `Research_Time_Hours` for improved readability.
+
+4. **Data Type & Date Formatting**
+   - Converted `Time_of_Purchase` into an appropriate date format.
+   - Extracted relevant date components for time-based analysis.
+
+5. **Feature Engineering**
+   - Created additional analytical columns to support customer segmentation and purchasing behaviour analysis:
+     - `Age_Group`
+     - `Income_Category`
+     - `Purchase_Amount_Category`
+     - `Purchase_Frequency_Group`
+     - `Purchase_Month`
+     - `Purchase_Quarter`
+     - `Purchase_Weekday`
+     - `Satisfaction_Group`
+     - `Return_Category`
+     - `Discount_Sensitivity_Group`
+     - `Shopping_Device_Category`
+     - `Purchase_Decision_Speed`
+
+6. **Categorical Data Transformation**
+   - Grouped customer age, income, purchase amount, and purchase frequency into meaningful categories.
+   - Standardized discount sensitivity into **Low, Medium, and High** categories.
+   - Categorized shopping devices into **Smartphone, Tablet, and Laptop**.
+   - Classified purchase decision speed based on `Time_to_Decision`.
+
+The cleaned dataset was used for further exploratory analysis and Power BI dashboard development.
