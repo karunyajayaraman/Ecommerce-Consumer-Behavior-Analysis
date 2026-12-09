@@ -142,3 +142,107 @@ Data cleaning and preprocessing were performed using **Python and Pandas** to im
    - Classified purchase decision speed based on `Time_to_Decision`.
 
 The cleaned dataset was used for further exploratory analysis and Power BI dashboard development.
+
+## Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was performed using **Python, Pandas, Matplotlib, and Seaborn** to understand customer behaviour, identify patterns, and explore relationships between different variables.
+
+The analysis covered the following areas:
+
+### 1. Customer Purchasing Patterns
+- Analyzed purchase amounts and purchase frequency.
+- Examined customer preferences across product categories.
+- Explored overall customer spending behaviour.
+
+### 2. Demographic Analysis
+- Examined purchasing behaviour across different age groups and genders.
+- Analyzed spending patterns based on income levels and occupation.
+- Explored demographic differences in customer purchasing behaviour.
+
+### 3. Time-Based Purchasing Trends
+- Analyzed purchasing patterns across months and quarters.
+- Examined day-wise variations in customer purchases.
+- Explored time-based trends in purchasing activity.
+
+### 4. Shopping Channel & Payment Preferences
+- Compared Online, In-Store, and Mixed shopping behaviour.
+- Examined device usage across shopping preferences.
+- Analyzed customer payment method preferences.
+
+### 5. Customer Experience & Return Behaviour
+- Examined product ratings and customer satisfaction.
+- Compared customer satisfaction across product categories.
+- Explored brand loyalty and return-related patterns.
+
+### 6. Purchase Decision-Making Behaviour
+- Analyzed product research time and time taken to make purchase decisions.
+- Explored discount sensitivity and marketing influence.
+- Examined factors associated with customer purchase intent.
+
+## Data Modeling & Power BI Dashboard
+
+### 8.1 Data Modeling & Preparation
+
+The cleaned dataset was imported into **Microsoft Power BI** for further data preparation, modeling, and visualization.
+
+The following activities were performed:
+
+- Imported the cleaned CSV dataset into Power BI.
+- Reviewed column names and data types to ensure consistency.
+- Organized numerical and categorical fields for analytical reporting.
+- Used the prepared dataset and engineered features to support customer segmentation and business analysis.
+- Created the data structure required for interactive dashboard development.
+
+### 8.2 Power BI Dashboard Development
+
+Developed an interactive **Power BI dashboard** to present customer purchasing patterns, demographic insights, shopping preferences, customer experience, and purchase decision-making behaviour.
+
+#### Key Performance Indicators (KPIs)
+
+The dashboard includes the following key metrics:
+
+- **Total Customers**
+- **Total Purchase Amount**
+- **Average Purchase Amount**
+- **Average Purchase Frequency**
+- **Average Customer Satisfaction**
+- **Average Product Rating**
+
+#### Interactive Filters (Slicers)
+
+Implemented interactive slicers to enable users to explore customer purchasing behaviour across different segments:
+
+- Gender
+- Age Group
+- Income Category
+- Product Category
+- Shopping Channel
+
+#### Dashboard Visualizations
+
+The dashboard presents key analytical findings through visualizations covering:
+
+- Customer purchasing patterns and spending behaviour.
+- Demographic differences in customer spending.
+- Monthly, quarterly, and day-wise purchasing trends.
+- Shopping channel, device, and payment preferences.
+- Customer satisfaction and product return patterns.
+- Product research time, purchase decision speed, discount sensitivity, and marketing influence.
+
+The interactive dashboard enables users to filter customer segments, compare purchasing patterns, and derive meaningful business insights.
+
+## Dashboard Preview
+
+![E-Commerce Consumer Behavior Dashboard](images/ecommerce_dashboard.png)
+
+### 8.1 Data Model
+
+The following screenshot shows the data model used for the Power BI analysis.
+
+![Power BI Data Model](images/data_model.png)
+
+### 8.2 Power BI Dashboard
+
+The following screenshot presents the interactive E-Commerce Consumer Behavior Analysis dashboard.
+
+![E-Commerce Consumer Behavior Dashboard](images/ecommerce_dashboard.png)
