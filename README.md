@@ -193,6 +193,10 @@ The following activities were performed:
 - Used the prepared dataset and engineered features to support customer segmentation and business analysis.
 - Created the data structure required for interactive dashboard development.
 
+The following image illustrates the data model used for the Power BI analysis.
+
+![Power BI Data Model](images/Data%20modelling.PNG)
+
 ### 8.2 Power BI Dashboard Development
 
 Developed an interactive **Power BI dashboard** to present customer purchasing patterns, demographic insights, shopping preferences, customer experience, and purchase decision-making behaviour.
@@ -231,14 +235,93 @@ The dashboard presents key analytical findings through visualizations covering:
 
 The interactive dashboard enables users to filter customer segments, compare purchasing patterns, and derive meaningful business insights.
 
-### 8.1 Data Model
-
-The following image illustrates the data model used for the Power BI analysis.
-
-![Power BI Data Model](images/Data%20modelling.PNG)
-
-### 8.2 Power BI Dashboard
+### Power BI Dashboard
 
 The following image presents the interactive E-Commerce Consumer Behavior Analysis dashboard.
 
 ![E-Commerce Consumer Behavior Dashboard](images/Dashboard.PNG)
+
+## Key Insights & Findings
+
+The analysis revealed meaningful patterns in customer purchasing behaviour, demographic spending, shopping preferences, customer experience, and purchase decision-making.
+
+### 1. Customer Purchasing Patterns
+- Analyzed customer spending behaviour based on purchase amount and purchase frequency.
+- Identified purchasing preferences across different product categories.
+
+### 2. Demographic Analysis
+- Examined differences in purchasing behaviour across age groups, gender, income levels, and occupation.
+- Identified variations in customer spending patterns across demographic segments.
+
+### 3. Time-Based Purchasing Trends
+- Evaluated monthly, quarterly, and day-wise purchasing patterns.
+- Identified variations in customer purchasing activity over time.
+
+### 4. Shopping Channel & Payment Preferences
+- Compared customer preferences across Online, In-Store, and Mixed shopping channels.
+- Examined device usage and payment method preferences.
+
+### 5. Customer Experience & Return Behaviour
+- Compared average customer satisfaction across product categories.
+- Examined product ratings, brand loyalty, and return-related patterns.
+
+### 6. Purchase Decision-Making Behaviour
+- Analyzed the relationship between product research time and purchase decision-making time.
+- Explored discount sensitivity and marketing influence in relation to purchase intent.
+
+## Business Recommendations
+
+Based on the customer behavior analysis, the following recommendations can help e-commerce businesses improve customer engagement, shopping experience, and business performance.
+
+1. **Optimize Product Category Strategies**
+   - Use purchasing patterns and category preferences to identify products that require greater marketing focus.
+   - Develop targeted promotional strategies based on customer demand.
+
+2. **Implement Customer Segmentation**
+   - Use demographic insights such as age, gender, income, and occupation to develop relevant customer segments.
+   - Tailor marketing campaigns to different customer groups.
+
+3. **Improve Marketing Campaign Timing**
+   - Use monthly, quarterly, and day-wise purchasing trends to plan promotional campaigns.
+   - Align marketing activities with observed customer purchasing patterns.
+
+4. **Enhance Shopping Channel Experience**
+   - Optimize the shopping experience across Online, In-Store, and Mixed channels.
+   - Consider device usage and payment preferences when improving customer convenience.
+
+5. **Improve Customer Satisfaction and Loyalty**
+   - Monitor customer ratings and satisfaction across product categories.
+   - Identify areas for improvement in customer experience and strengthen customer retention strategies.
+
+6. **Strengthen Purchase Decision Engagement**
+   - Provide relevant product information to support customers during product research.
+   - Explore targeted discounts and marketing engagement strategies based on customer preferences and purchase decision behaviour.
+
+## Conclusion
+
+This project demonstrates an end-to-end data analytics workflow, covering **data cleaning, feature engineering, descriptive statistical analysis, exploratory data analysis, and interactive dashboard development**.
+
+Using **Python and Microsoft Power BI**, the project explored customer purchasing patterns, demographic differences, shopping preferences, customer experience, and purchase decision-making behaviour.
+
+The analysis helped transform raw customer data into meaningful insights and business recommendations that can support data-driven decision-making in the e-commerce industry.
+
+This project strengthened practical skills in **data preparation, statistical analysis, data visualization, and business intelligence reporting**.
+
+## Repository Structure
+
+```text
+Ecommerce-Consumer-Behavior-Analysis/
+│
+├── images/
+│   ├── Data modelling.PNG
+│   └── Dashboard.PNG
+│
+├── data/
+│   ├── Ecommerce_Consumer_Behavior_Analysis_Data.csv
+│   └── ecommerce_cleaned.csv
+│
+├── notebooks/
+│   └── Ecommerce_Consumer_Behavior_Analysis.ipynb
+│
+├── README.md
+└── .gitignore
